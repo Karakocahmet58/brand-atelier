@@ -1,0 +1,12 @@
+{
+  "name": "brand-atelier",
+  "description": "Brand research and original website design for Claude.",
+  "owner": { "name": "Karakocahmet58" },
+  "plugins": [
+    {
+      "name": "brand-atelier",
+      "source": "./",
+      "description": "Research brand websites, form an original direction, build the site and check it against the references."
+    }
+  ]
+}
