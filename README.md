@@ -11,16 +11,7 @@ A Claude skill that studies real brand websites, develops an original direction 
 3. **Build.** Writes the copy, then the site, with visible placeholders in place of invented prices or quotes.
 4. **Audit.** Lists shared colours, typefaces, phrases and section order between the new page and its references, for a person to judge. Also reviews existing sites.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add Karakocahmet58/brand-atelier
-/plugin install brand-atelier@brand-atelier
-```
-
-For the Claude apps, zip the folder `skills/brand-atelier` and upload it as a custom skill.
+## Requirements
 
 Fresh research and the visual audit use whatever browser tool your Claude session has. Without one, the skill works from its bundled notes and says what it could not check.
 
@@ -32,7 +23,7 @@ Fresh research and the visual audit use whatever browser tool your Claude sessio
 
 ## Privacy and network use
 
-The plugin is text only: instructions and notes, with no programs, hooks, telemetry or credentials. During research Claude opens the sites chosen for the task with its own tools, and those sites see an ordinary visit. Notes stay in your project.
+The plugin is text only: instructions and notes, with no programs and no telemetry. It never asks for passwords or keys. During research Claude opens the sites chosen for the task with its own tools, and those sites see an ordinary visit. Notes stay in your project.
 
 ## Limits
 
