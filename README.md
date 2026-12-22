@@ -22,8 +22,8 @@ For the Claude apps, zip the folder `skills/brand-atelier` and upload it as a cu
 
 Research and audit need Node.js 18 or later and Playwright:
 
-    npm install playwright
-    npx playwright install chromium
+    npm install playwright@1.66.1
+    npx -y playwright@1.66.1 install chromium
 
 Without them the skill still works from its bundled notes.
 

@@ -10,6 +10,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-save playwright
-      - run: npx playwright install --with-deps chromium
+      - run: npm install --no-save playwright@1.66.1
+      - run: npx -y playwright@1.66.1 install --with-deps chromium
       - run: node --test tests/scripts.test.cjs

@@ -20,8 +20,8 @@ Claude Code içinde:
 
 Araştırma ve denetim için Node.js 18+ ve Playwright gerekir:
 
-    npm install playwright
-    npx playwright install chromium
+    npm install playwright@1.66.1
+    npx -y playwright@1.66.1 install chromium
 
 ## Örnek
 

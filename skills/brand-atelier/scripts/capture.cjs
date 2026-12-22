@@ -193,7 +193,7 @@ async function main() {
   }
   let chromium;
   try { ({ chromium } = require('playwright')); } catch {
-    console.error('Playwright is not installed. Run: npm install playwright && npx playwright install chromium');
+    console.error('Playwright is not installed. The setup steps are in the plugin README.');
     return 2;
   }
   // One host is visited one page at a time; different hosts run in parallel.
