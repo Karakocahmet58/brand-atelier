@@ -6,9 +6,9 @@ Gerçek marka sitelerini inceleyen, işin kendi dünyasından özgün bir marka 
 
 ## Ne yapar
 
-1. **Araştırma.** Siteleri Claude'un tarayıcı aracıyla açar; renk, yazı, yapı ve ekran görüntüsü kaydeder. 15 alandan 40 ana sayfanın tarihli notlarıyla gelir.
+1. **Araştırma.** Siteleri Claude'un tarayıcı aracıyla açar; renk, yazı, yapı ve ekran görüntüsü kaydeder. 16 alandan 45 ana sayfanın tarihli notlarıyla gelir.
 2. **Yön.** Konunun somut gerçeklerinden üç yön üretir, rakibe de uyacak kadar genel olanı eler.
-3. **Yapım.** Önce metni, sonra siteyi yazar. Fiyat ya da müşteri yorumu uydurmaz, görünür yer tutucu bırakır.
+3. **Yapım.** Önce metni, sonra siteyi yazar. Fiyat ya da müşteri yorumu uydurmaz, görünür yer tutucu bırakır. Kaydırmayla ilerleyen, kullanışlı animasyonlar için bir rehber içerir.
 4. **Denetim.** Yeni sayfa ile referanslar arasındaki ortak renk, yazı tipi, ifade ve bölüm sırasını listeler. Var olan siteleri de değerlendirir.
 
 ## Gerekenler
