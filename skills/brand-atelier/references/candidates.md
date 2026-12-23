@@ -17,7 +17,7 @@ Starting points, not observations. Find each brand's official site by its name, 
 | Hotels, travel | Aman*, Ace Hotel |
 | Cars | Polestar*, Rivian*, Togg* |
 | Museums | Rijksmuseum*, Tate*, Istanbul Modern*, MoMA |
-| Entertainment, motion-led | Beast Games*, Grand Theft Auto VI*, Igloo Inc.*, Lusion |
+| Entertainment, motion-led | Beast Games*, Grand Theft Auto VI*, Igloo (the company)*, Lusion |
 | Health, learning | Headspace*, Oura*, Duolingo*, Brilliant* |
 | Studios, galleries of sites | Pentagram*, Awwwards, Siteinspire |
 

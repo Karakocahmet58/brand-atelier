@@ -1,8 +1,8 @@
 # Field notes: 45 brand front pages
 
-Visited 22 December 2026 at 1440 px in a real browser. Front pages only, during holiday sales, mostly as served to a US visitor. **Seen** is measured or visible in a screenshot. **Principle** is our reading, not the brand's stated intent. **Leave alone** is the signature that would make a new design look borrowed. Entries marked † were visited on 23 December 2026 at 1100 and 1280 px, scrolled in steps to study movement; smoothness was not judged. Sites change, so revisit before relying on a detail.
+Visited 22 December 2026 at 1440 px in a real browser. Front pages only, during holiday sales, mostly as served to a US visitor. **Seen** is measured or visible in a screenshot. **Principle** is our reading, not the brand's stated intent. **Leave alone** is the signature that would make a new design look borrowed. Entries marked "second visit day" were visited on 23 December 2026 at 1100 and 1280 px, scrolled in steps to study movement; smoothness was not judged. Sites change, so revisit before relying on a detail.
 
-Contents: [Software](#software) · [Money](#money) · [Technology giants](#technology-giants) · [Devices and sound](#devices-and-sound) · [Fashion](#fashion) · [Fragrance and beauty](#fragrance-and-beauty) · [Outdoor and sport](#outdoor-and-sport) · [Food and drink](#food-and-drink) · [Coffee chains in Turkey](#coffee-chains-in-turkey) · [Furniture and architecture](#furniture-and-architecture) · [Hotels](#hotels) · [Cars](#cars) · [Museums](#museums) · [Entertainment](#entertainment) · [Health and learning](#health-and-learning) · [Design studio](#design-studio) · [Shared habits](#shared-habits) · [Gaps](#gaps) · [Not observed](#not-observed)
+Contents: Software, Money, Technology giants, Devices and sound, Fashion, Fragrance and beauty, Outdoor and sport, Food and drink, Coffee chains in Turkey, Furniture and architecture, Hotels, Cars, Museums, Entertainment, Health and learning, Design studio, Shared habits, Gaps, Not observed
 
 ## Software
 
@@ -83,10 +83,10 @@ Principle: the container speaks as loudly as the content; one familiar object ca
 **Graza.** Seen: condensed Garamond with a typewriter face; peach `#f6e6d9`, olive `#3c422e`, sharp yellow-green `#d1e030`; hand-drawn olives and pickers; verbs (Sear, Grill, Bake) scattered as a menu; harvest place and months in a strip.
 Principle: name products and navigation by use ("Drizzle", "Sizzle"); print the harvest, not the word "fresh". Leave alone: olive characters, squeeze-bottle green.
 
-**Agrumea Farm** † (Sicily). Seen: cream `#fdf3eb`, dark wine and orange; scrolling turns a wheel of tilted jars above a wine-coloured dome; the slogan "We grow, process and preserve" runs along the dome's curve and turns with it; the jars' own labels bring nearly all other colour; one small product link stays fixed in place. A percentage counter came first, and the front page does not scroll in the ordinary way.
+**Agrumea Farm** (Sicily, second visit day). Seen: cream `#fdf3eb`, dark wine and orange; scrolling turns a wheel of tilted jars above a wine-coloured dome; the slogan "We grow, process and preserve" runs along the dome's curve and turns with it; the jars' own labels bring nearly all other colour; one small product link stays fixed in place. A percentage counter came first, and the front page does not scroll in the ordinary way.
 Principle: when the range is small and the packaging is good, let the visitor turn the shelf. Leave alone: jars circling a dome with a curved slogan.
 
-**SPYLT** †. Seen: the first screen is a full-screen film of the can among ice cream and chocolate; heavy condensed Anton capitals; every can stands taller than its flat colour panel; a slanted yellow ribbon reads "Crack. Chug. Chill."; a section of colour ends in a drip over the next one.
+**SPYLT** (second visit day). Seen: the first screen is a full-screen film of the can among ice cream and chocolate; heavy condensed Anton capitals; every can stands taller than its flat colour panel; a slanted yellow ribbon carries three short verbs; a section of colour ends in a drip over the next one.
 Principle: let the product's own behaviour, here dripping, join one section to the next. Leave alone: drips and slanted ribbon.
 
 **Kurukahveci Mehmet Efendi** (Turkey). Seen: condensed Univers; burgundy and dusty rose; the emblem repeated in every section; 155th year in the logo; archive photographs in the same grid as products.
@@ -145,13 +145,13 @@ Principle: for a venue, dates are the content; keep them in one place in every r
 
 ## Entertainment
 
-**Beast Games** †. Seen: the logo stands sharp in front of a blurred arena; on scrolling, the logo shrinks to the corner while the host behind it comes into focus; banknotes fall at several depths; film scenes follow, then black with large pink and cyan figures for players and prize money.
+**Beast Games** (second visit day). Seen: the logo stands sharp in front of a blurred arena; on scrolling, the logo shrinks to the corner while the host behind it comes into focus; banknotes fall at several depths; film scenes follow, then black with large pink and cyan figures for players and prize money.
 Principle: hand attention from the name to the subject in a single movement, then prove the scale with numbers. Leave alone: falling banknotes, the flame in the logo.
 
-**Grand Theft Auto VI** †. Seen: cover artwork framed on dark indigo; full-screen city at dusk; scenes fade through the same indigo; pink only on "Buy Now", which stays in the header after the first screen. The first screen stayed empty for several seconds during our visit.
+**Grand Theft Auto VI** (second visit day). Seen: cover artwork framed on dark indigo; full-screen city at dusk; scenes fade through the same indigo; pink only on "Buy Now", which stays in the header after the first screen. The first screen stayed empty for several seconds during our visit.
 Principle: one dark tone between scenes makes different pictures feel like one place. Leave alone: pink and violet dusk, comic-panel cover.
 
-**Igloo Inc.** †. Seen: a white line drawing of an igloo gains stone, then ground, then mountains; further scrolling passes objects in ice and a figure made of particles, and the igloo breaks into blocks; one cold grey throughout. No readable page text was found, so the content may be closed to screen readers.
+**Igloo** (the company, second visit day). Seen: a white line drawing of an igloo gains stone, then ground, then mountains; further scrolling passes objects in ice and a figure made of particles, and the igloo breaks into blocks; one cold grey throughout. No readable page text was found, so the content may be closed to screen readers.
 Principle: building the subject in front of the visitor can replace an introduction. Keep real text beside it. Leave alone: the igloo, grey fog with white outlines.
 
 ## Health and learning
