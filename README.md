@@ -19,7 +19,7 @@ Fresh research and the visual audit use whatever browser tool your Claude sessio
 
 - "Design a brand and a one-page site for a family cheesemaker in Kars. Look at sites from other fields first."
 - "Give me three brand directions for a bakery that only opens at night."
-- "Review my site and tell me what looks generic: https://example.com"
+- "Review my site and tell me what looks generic."
 
 ## Privacy and network use
 

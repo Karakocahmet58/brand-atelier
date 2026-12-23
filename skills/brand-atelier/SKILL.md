@@ -1,7 +1,7 @@
 ---
 name: brand-atelier
-description: Research real brand websites, develop an original brand direction from the subject's own world, build the website, and check the result for resemblance to its references. Use when the user wants a brand identity, brand name, visual direction, or a distinctive marketing site, landing page or homepage; asks to study, tour or compare brand or competitor websites for design inspiration; asks for a design review of their own brand site; or says a design looks generic, templated, AI-made or too close to another site. Also use for the same requests in other languages, such as "marka sitesi tasarla", "özgün tasarım", "siteleri gez". Not for app dashboards, for debugging existing CSS, or for reproducing an existing site.
-license: Complete terms in LICENSE.txt
+description: Research real brand websites, develop an original brand direction from the subject's own world, build the website, and check the result for resemblance to its references. Use when the user wants a brand identity, brand name, visual direction, or a distinctive marketing site, landing page or home page; asks to study, tour or compare brand or competitor websites for design inspiration; asks for a design review of their own brand site; or says a design looks generic, templated, AI-made or too close to another site. Also use for the same requests in other languages, such as "marka sitesi tasarla", "özgün tasarım", "siteleri gez". Not for app dashboards, for debugging existing CSS, or for reproducing an existing site.
+license: Apache-2.0
 compatibility: Fresh research and visual checks need a browser tool and network access to the sites visited. Direction and build work without them.
 ---
 

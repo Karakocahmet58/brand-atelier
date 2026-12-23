@@ -2,8 +2,6 @@
 
 Gerçek marka sitelerini inceleyen, işin kendi dünyasından özgün bir marka yönü çıkaran, siteyi kuran ve sonucun referanslara benzeyip benzemediğini denetleyen bir Claude skill'i.
 
-[English](README.md)
-
 ## Ne yapar
 
 1. **Araştırma.** Siteleri Claude'un tarayıcı aracıyla açar; renk, yazı, yapı ve ekran görüntüsü kaydeder. 16 alandan 45 ana sayfanın tarihli notlarıyla gelir.

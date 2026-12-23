@@ -1,6 +1,6 @@
-# Field notes: 45 brand homepages
+# Field notes: 45 brand front pages
 
-Visited 22 December 2026 at 1440 px in a real browser. Homepages only, during holiday sales, mostly as served to a US visitor. **Seen** is measured or visible in a screenshot. **Principle** is our reading, not the brand's stated intent. **Leave alone** is the signature that would make a new design look borrowed. Entries marked † were visited on 23 December 2026 at 1100 and 1280 px, scrolled in steps to study movement; smoothness was not judged. Sites change, so revisit before relying on a detail.
+Visited 22 December 2026 at 1440 px in a real browser. Front pages only, during holiday sales, mostly as served to a US visitor. **Seen** is measured or visible in a screenshot. **Principle** is our reading, not the brand's stated intent. **Leave alone** is the signature that would make a new design look borrowed. Entries marked † were visited on 23 December 2026 at 1100 and 1280 px, scrolled in steps to study movement; smoothness was not judged. Sites change, so revisit before relying on a detail.
 
 Contents: [Software](#software) · [Money](#money) · [Technology giants](#technology-giants) · [Devices and sound](#devices-and-sound) · [Fashion](#fashion) · [Fragrance and beauty](#fragrance-and-beauty) · [Outdoor and sport](#outdoor-and-sport) · [Food and drink](#food-and-drink) · [Coffee chains in Turkey](#coffee-chains-in-turkey) · [Furniture and architecture](#furniture-and-architecture) · [Hotels](#hotels) · [Cars](#cars) · [Museums](#museums) · [Entertainment](#entertainment) · [Health and learning](#health-and-learning) · [Design studio](#design-studio) · [Shared habits](#shared-habits) · [Gaps](#gaps) · [Not observed](#not-observed)
 
@@ -45,7 +45,7 @@ Principle: let the colour of each product colour its own panel. Leave alone: pas
 
 ## Devices and sound
 
-**Teenage Engineering.** Seen: its own te-20 face at weight 100; navigation drawn as line objects; the December homepage is a 25-door calendar of white embossed moulds; no marketing headline.
+**Teenage Engineering.** Seen: its own te-20 face at weight 100; navigation drawn as line objects; the December front page is a 25-door calendar of white embossed moulds; no marketing headline.
 Principle: a page can behave like the product; moulded parts are the language of the thing being made. Leave alone: white embossed tiles, line-object menu.
 
 **Bang & Olufsen.** Seen: near-black film, then calm white; "Form. Function. Feeling."; the footer is a full blue `#060daa` field with the name set vertically up both edges.
@@ -62,7 +62,7 @@ Principle: extreme contrast in scale, tiny against huge with nothing between, re
 ## Fragrance and beauty
 
 **Byredo.** Seen: one full-screen still life and then the footer; page only 1463 px tall; text at 8 and 12 px; a stencil-like wordmark repeated large at the bottom.
-Principle: a homepage may be one picture and an exit. But 8 px text excludes readers; take the brevity, not the size. Leave alone: the cut wordmark.
+Principle: a front page may be one picture and an exit. But 8 px text excludes readers; take the brevity, not the size. Leave alone: the cut wordmark.
 
 **Glossier.** Seen: Apercu; the wordmark cropped huge across the lower edge of the hero photo; electric blue `#0600ff` for offers over soft pink; prices and sizes selectable in the grid.
 Principle: one harsh colour keeps a soft palette from turning sweet. Leave alone: giant cropped script over pink.
@@ -83,7 +83,7 @@ Principle: the container speaks as loudly as the content; one familiar object ca
 **Graza.** Seen: condensed Garamond with a typewriter face; peach `#f6e6d9`, olive `#3c422e`, sharp yellow-green `#d1e030`; hand-drawn olives and pickers; verbs (Sear, Grill, Bake) scattered as a menu; harvest place and months in a strip.
 Principle: name products and navigation by use ("Drizzle", "Sizzle"); print the harvest, not the word "fresh". Leave alone: olive characters, squeeze-bottle green.
 
-**Agrumea Farm** † (Sicily). Seen: cream `#fdf3eb`, dark wine and orange; scrolling turns a wheel of tilted jars above a wine-coloured dome; the slogan "We grow, process and preserve" runs along the dome's curve and turns with it; the jars' own labels bring nearly all other colour; one small product link stays fixed in place. A percentage counter came first, and the homepage does not scroll in the ordinary way.
+**Agrumea Farm** † (Sicily). Seen: cream `#fdf3eb`, dark wine and orange; scrolling turns a wheel of tilted jars above a wine-coloured dome; the slogan "We grow, process and preserve" runs along the dome's curve and turns with it; the jars' own labels bring nearly all other colour; one small product link stays fixed in place. A percentage counter came first, and the front page does not scroll in the ordinary way.
 Principle: when the range is small and the packaging is good, let the visitor turn the shelf. Leave alone: jars circling a dome with a curved slogan.
 
 **SPYLT** †. Seen: the first screen is a full-screen film of the can among ice cream and chocolate; heavy condensed Anton capitals; every can stands taller than its flat colour panel; a slanted yellow ribbon reads "Crack. Chug. Chill."; a section of colour ends in a drip over the next one.
@@ -94,14 +94,14 @@ Principle: heritage belongs beside the product, not buried in "About". Leave alo
 
 ## Coffee chains in Turkey
 
-**Kahve Dünyası.** Seen: petrol green `#005e5b`; Gotham; a toy train carrying gift boxes as the seasonal hero; a full shop with prices, categories and basket buttons; gifts come first in the menu, before coffee; app download near the end.
+**Kahve Dünyası.** Seen: petrol green `#005e5b`; Gotham; a toy train carrying gift boxes as the seasonal hero; a full shop with prices, categories and basket buttons; gifts come first in the menu, before coffee; the phone app near the end.
 Principle: lead with the occasion people buy for, not the category you belong to. Leave alone: petrol green with festive boxes.
 
 **Starbucks Türkiye.** Seen: SoDoSans; seasonal red hero over the house greens `#1e3932` and `#006241`; menu, rewards, delivery and social responsibility as equal illustrated tiles; two filled buttons side by side in the header.
 Principle: a seasonal colour may take over the first screen if the house colour holds everything below. Leave alone: the greens, the cup line-up.
 
 **Coffy.** Seen: a very short page; Bebas Neue capitals "İYİ KAHVEDE BULUŞALIM" with a promise of accessible prices; two service cards only: pick up, or have it delivered; franchise question in the main menu. White hero text on light grey was hard to read, possibly because its background video did not load.
-Principle: if there are two ways to buy, a homepage can be two cards. Leave alone: black bar with condensed capitals.
+Principle: if there are two ways to buy, a front page can be two cards. Leave alone: black bar with condensed capitals.
 
 **Arabica Coffee House.** Seen: navy `#1b384a` with coffee brown; Poppins; circular photographs ringed by the brand name, joined by a dotted line down the page; branches, franchise and online shop side by side in the menu.
 Principle: one thread drawn through the page can link unrelated subjects. Leave alone: ringed circular photos.
@@ -186,7 +186,7 @@ Follow or break these on purpose.
 
 ## Gaps
 
-Things none of these homepages did, so there is room.
+Things none of these front pages did, so there is room.
 - Use the sequence or duration of production as the skeleton of the page
 - Borrow the layout of trade paperwork: weigh slips, labels, logbooks, test certificates
 - Let the structure of the site's own language shape the typography, instead of setting any language in the same layout
@@ -195,4 +195,4 @@ Things none of these homepages did, so there is room.
 
 ## Not observed
 
-These were attempted and gave nothing usable, so no claims are made about them: Aesop, Vitra, Blue Bottle Coffee, Ace Hotel and MoMA (refused the visit); Awwwards (server error); Patagonia (maintenance page); Herman Miller and Mavi (redirected to an unreachable address); Sony, Dyson, Tesla, LEGO and Espressolab (refused the visit); Mikel (server error); Gloria Jean's Türkiye (styles did not load); Kronotrop (redirected to an unreachable address); Nike (error dialog); Caffè Nero (international site only, covered by a cookie dialog); Le Labo (region gate); Lusion (3D scene did not render); Delassus (redirected to an unreachable address); Vakko and Are.na (empty or error page).
+These were attempted and gave nothing usable, so no claims are made about them: Aesop, Vitra, Blue Bottle Coffee, Ace Hotel and MoMA (refused the visit); Awwwards (server error); Patagonia (maintenance page); Herman Miller and Mavi (redirected to an unreachable site); Sony, Dyson, Tesla, LEGO and Espressolab (refused the visit); Mikel (server error); Gloria Jean's Türkiye (styles did not load); Kronotrop (redirected to an unreachable site); Nike (error dialog); Caffè Nero (international site only, covered by a cookie dialog); Le Labo (region gate); Lusion (3D scene did not render); Delassus (redirected to an unreachable site); Vakko and Are na (empty or error page).
