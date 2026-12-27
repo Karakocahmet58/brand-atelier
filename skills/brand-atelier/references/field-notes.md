@@ -151,7 +151,7 @@ Principle: hand attention from the name to the subject in a single movement, the
 **Grand Theft Auto VI** (second visit day). Seen: cover artwork framed on dark indigo; full-screen city at dusk; scenes fade through the same indigo; pink only on "Buy Now", which stays in the header after the first screen. The first screen stayed empty for several seconds during our visit.
 Principle: one dark tone between scenes makes different pictures feel like one place. Leave alone: pink and violet dusk, comic-panel cover.
 
-**Igloo** (the company, second visit day). Seen: a white line drawing of an igloo gains stone, then ground, then mountains; further scrolling passes objects in ice and a figure made of particles, and the igloo breaks into blocks; one cold grey throughout. No readable page text was found, so the content may be closed to screen readers.
+**Igloo** (the company, second visit day). Seen: a white line drawing of an igloo gains stone, then ground, then mountains; further scrolling passes objects in ice and a figure made of particles, and the igloo breaks into blocks; one cold grey throughout. We found no readable page text, so the content may be closed to screen readers.
 Principle: building the subject in front of the visitor can replace an introduction. Keep real text beside it. Leave alone: the igloo, grey fog with white outlines.
 
 ## Health and learning

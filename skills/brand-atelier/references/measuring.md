@@ -43,7 +43,7 @@ One shared item is ordinary. Several with the *same* reference deserve a change.
 
 ## Motion
 
-Read this when the brief asks for animation, or when the direction's signature moves. Examples come from [field-notes.md](field-notes.md).
+Read this when the brief asks for animation, or when the direction's signature moves. Examples come from the field notes.
 
 ### Choose the one movement
 
@@ -71,7 +71,7 @@ These are patterns, not signatures. The object, the path and the pace must come 
 
 ### Keep the page usable
 
-- **Works while loading.** Name, offer and main action are readable at once. No percentage counter in front of the content.
+- **Works while loading.** The name, offer and main action are readable at once, with no percentage counter in front of them.
 - **Works without motion.** When the visitor prefers reduced motion, show the finished state of every scene, not an empty one.
 - **Real text.** Headings and links stay in the page as text, even over a 3D scene, so search engines and screen readers find them.
 - **Another way through.** Anything reached by scrolling or dragging is also reachable by keyboard and by an ordinary link.
