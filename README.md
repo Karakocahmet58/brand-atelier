@@ -6,7 +6,7 @@ A Claude skill that studies real brand websites, develops an original direction 
 
 ## What it does
 
-1. **Research.** Opens brand sites in Claude's browser tool and records colours, type, structure and screenshots. Comes with dated notes on 45 homepages in 16 fields, from Apple and Stripe to the Rijksmuseum and Turkish coffee chains.
+1. **Research.** Opens brand sites in Claude's browser tool and records colours, type, structure and screenshots. Comes with dated notes on 44 homepages in 16 fields, from Apple and Stripe to the Rijksmuseum and Turkish coffee chains.
 2. **Direction.** Drafts three directions from concrete facts about the subject, then rejects any that would suit a competitor just as well.
 3. **Build.** Writes the copy, then the site, with visible placeholders in place of invented prices or quotes. Includes a guide to scroll animation that stays usable.
 4. **Audit.** Lists shared colours, typefaces, phrases and section order between the new page and its references, for a person to judge. Also reviews existing sites.

@@ -1,4 +1,4 @@
-# Field notes: 45 brand front pages
+# Field notes: 44 brand front pages
 
 Visited 22 December 2026 at 1440 px in a real browser. Front pages only, during holiday sales, mostly as served to a US visitor. **Seen** is measured or visible in a screenshot. **Principle** is our reading, not the brand's stated intent. **Leave alone** is the signature that would make a new design look borrowed. Entries marked "second visit day" were visited on 23 December 2026 at 1100 and 1280 px, scrolled in steps to study movement; smoothness was not judged. Sites change, so revisit before relying on a detail.
 
@@ -147,9 +147,6 @@ Principle: for a venue, dates are the content; keep them in one place in every r
 
 **Beast Games** (second visit day). Seen: the logo stands sharp in front of a blurred arena; on scrolling, the logo shrinks to the corner while the host behind it comes into focus; banknotes fall at several depths; film scenes follow, then black with large pink and cyan figures for players and prize money.
 Principle: hand attention from the name to the subject in a single movement, then prove the scale with numbers. Leave alone: falling banknotes, the flame in the logo.
-
-**Grand Theft Auto VI** (second visit day). Seen: cover artwork framed on dark indigo; full-screen city at dusk; scenes fade through the same indigo; pink only on "Buy Now", which stays in the header after the first screen. The first screen stayed empty for several seconds during our visit.
-Principle: one dark tone between scenes makes different pictures feel like one place. Leave alone: pink and violet dusk, comic-panel cover.
 
 **Igloo** (the company, second visit day). Seen: a white line drawing of an igloo gains stone, then ground, then mountains; further scrolling passes objects in ice and a figure made of particles, and the igloo breaks into blocks; one cold grey throughout. We found no readable page text, so the content may be closed to screen readers.
 Principle: building the subject in front of the visitor can replace an introduction. Keep real text beside it. Leave alone: the igloo, grey fog with white outlines.

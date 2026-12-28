@@ -23,7 +23,7 @@ Follow the user's stated constraints over anything here, including when they ask
 
 Start with [references/field-notes.md](references/field-notes.md): dated observations of 40 brand sites in 15 fields. Read the entries that matter, plus the closing sections on shared habits and gaps. If notes are enough for the request, or there is no network, say so and move on.
 
-A second visit day added five motion-led sites and an Entertainment field, so the notes now hold 45 sites in 16 fields.
+A second visit day added four motion-led sites and an Entertainment field, so the notes now hold 44 sites in 16 fields.
 
 For fresh research, choose 5 to 8 sites: at most three from the client's own field and the rest from distant ones, because a design informed only by its own category converges on that category's average. Sites the user names come first; [references/candidates.md](references/candidates.md) lists others.
 
