@@ -1,6 +1,6 @@
 # Measuring a page, and making one move
 
-The first part covers recording and comparing pages. The last section, Motion, covers designing animation.
+The first sections cover recording a page, Motion covers designing animation, and the last section covers comparing a page with its references.
 
 Use whatever browser tool the session offers. With no browser, read the page source or ask the user for screenshots, and say which facts that leaves unmeasured.
 
@@ -29,17 +29,6 @@ Take three screenshots: first screen, full page, and 390 px wide.
 ## Split words in headings
 
 At each width, check whether any single word in a heading occupies two lines. Usual causes are `overflow-wrap: anywhere` and a size too large for the column. Reduce the size or widen the column; do not hyphenate a headline.
-
-## Comparing with references
-
-Go through each reference in turn and list only what both pages share:
-
-1. **Colour.** Two saturated colours that look the same side by side. Skip black, white and greys, which everyone uses.
-2. **Typeface.** The same family, leaving out system fonts.
-3. **Phrases.** Four or more consecutive words shared by two headings.
-4. **Order.** The same section types in nearly the same sequence.
-
-One shared item is ordinary. Several with the *same* reference deserve a change. Give no originality score, because none would be honest.
 
 ## Motion
 
@@ -81,3 +70,14 @@ These are patterns, not signatures. The object, the path and the pace must come 
 ### Check it
 
 Look at the start, the middle and the end of each movement, at 1440 and 390 px. Then check once with reduced motion on and once with the pictures blocked. The middle frame matters most: visitors stop anywhere, and text must be readable there too. If only still screenshots are available, say that smoothness was not judged.
+
+## Comparing with references
+
+Go through each reference in turn and list only what both pages share:
+
+1. **Colour.** Two saturated colours that look the same side by side. Skip black, white and greys, which everyone uses.
+2. **Typeface.** The same family, leaving out system fonts.
+3. **Phrases.** Four or more consecutive words shared by two headings.
+4. **Order.** The same section types in nearly the same sequence.
+
+One shared item is ordinary. Several with the *same* reference deserve a change. Give no originality score, because none would be honest.
