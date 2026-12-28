@@ -11,12 +11,13 @@ Starting points, not observations. Addresses may change, and some sites refuse a
 | Fashion | Acne Studios*, Jacquemus, SSENSE, Mavi, Vakko |
 | Fragrance, beauty | Byredo*, Glossier*, Aesop, Le Labo |
 | Outdoor, sport | Arc'teryx*, On (running shoes)*, Patagonia |
-| Food, drink | Oatly*, Graza*, Kurukahveci Mehmet Efendi*, Blue Bottle Coffee |
+| Food, drink | Oatly*, Graza*, Kurukahveci Mehmet Efendi*, Agrumea Farm*, SPYLT*, Blue Bottle Coffee |
 | Coffee chains, Turkey | Kahve Dünyası*, Starbucks Türkiye*, Coffy*, Arabica Coffee House*, Espressolab |
 | Furniture, architecture | HAY*, BIG (Bjarke Ingels Group)*, Vitra, Herman Miller |
 | Hotels, travel | Aman*, Ace Hotel |
 | Cars | Polestar*, Rivian*, Togg* |
 | Museums | Rijksmuseum*, Tate*, Istanbul Modern*, MoMA |
+| Entertainment, motion-led | Beast Games*, Grand Theft Auto VI*, Igloo (the company)*, Lusion |
 | Health, learning | Headspace*, Oura*, Duolingo*, Brilliant* |
 | Studios, galleries of sites | Pentagram*, Awwwards, Siteinspire |
 

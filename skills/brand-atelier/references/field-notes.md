@@ -1,8 +1,8 @@
-# Field notes: 40 brand front pages
+# Field notes: 45 brand front pages
 
-Visited 22 December 2026 at 1440 px in a real browser. Front pages only, during holiday sales, mostly as served to a US visitor. **Seen** is measured or visible in a screenshot. **Principle** is our reading, not the brand's stated intent. **Leave alone** is the signature that would make a new design look borrowed. Sites change, so revisit before relying on a detail.
+Visited 22 December 2026 at 1440 px in a real browser. Front pages only, during holiday sales, mostly as served to a US visitor. **Seen** is measured or visible in a screenshot. **Principle** is our reading, not the brand's stated intent. **Leave alone** is the signature that would make a new design look borrowed. Entries marked "second visit day" were visited on 23 December 2026 at 1100 and 1280 px, scrolled in steps to study movement; smoothness was not judged. Sites change, so revisit before relying on a detail.
 
-Contents: Software, Money, Technology giants, Devices and sound, Fashion, Fragrance and beauty, Outdoor and sport, Food and drink, Coffee chains in Turkey, Furniture and architecture, Hotels, Cars, Museums, Health and learning, Design studio, Shared habits, Gaps, Not observed
+Contents: Software, Money, Technology giants, Devices and sound, Fashion, Fragrance and beauty, Outdoor and sport, Food and drink, Coffee chains in Turkey, Furniture and architecture, Hotels, Cars, Museums, Entertainment, Health and learning, Design studio, Shared habits, Gaps, Not observed
 
 ## Software
 
@@ -83,6 +83,12 @@ Principle: the container speaks as loudly as the content; one familiar object ca
 **Graza.** Seen: condensed Garamond with a typewriter face; peach `#f6e6d9`, olive `#3c422e`, sharp yellow-green `#d1e030`; hand-drawn olives and pickers; verbs (Sear, Grill, Bake) scattered as a menu; harvest place and months in a strip.
 Principle: name products and navigation by use ("Drizzle", "Sizzle"); print the harvest, not the word "fresh". Leave alone: olive characters, squeeze-bottle green.
 
+**Agrumea Farm** (Sicily, second visit day). Seen: cream `#fdf3eb`, dark wine and orange; scrolling turns a wheel of tilted jars above a wine-coloured dome; the slogan "We grow, process and preserve" runs along the dome's curve and turns with it; the jars' own labels bring nearly all other colour; one small product link stays fixed in place. A percentage counter came first, and the front page does not scroll in the ordinary way.
+Principle: when the range is small and the packaging is good, let the visitor turn the shelf. Leave alone: jars circling a dome with a curved slogan.
+
+**SPYLT** (second visit day). Seen: the first screen is a full-screen film of the can among ice cream and chocolate; heavy condensed Anton capitals; every can stands taller than its flat colour panel; a slanted yellow ribbon carries three short verbs; a section of colour ends in a drip over the next one.
+Principle: let the product's own behaviour, here dripping, join one section to the next. Leave alone: drips and slanted ribbon.
+
 **Kurukahveci Mehmet Efendi** (Turkey). Seen: condensed Univers; burgundy and dusty rose; the emblem repeated in every section; 155th year in the logo; archive photographs in the same grid as products.
 Principle: heritage belongs beside the product, not buried in "About". Leave alone: the emblem and its burgundy.
 
@@ -137,6 +143,17 @@ Principle: how an image is cropped can be the brand, so the image itself may cha
 **Istanbul Modern** (Turkey). Seen: Gotham; white page with red section names; exhibitions, events, collection and cinema each in a steady row with dates; Turkish first, English one click away.
 Principle: for a venue, dates are the content; keep them in one place in every row. Leave alone: red square mark.
 
+## Entertainment
+
+**Beast Games** (second visit day). Seen: the logo stands sharp in front of a blurred arena; on scrolling, the logo shrinks to the corner while the host behind it comes into focus; banknotes fall at several depths; film scenes follow, then black with large pink and cyan figures for players and prize money.
+Principle: hand attention from the name to the subject in a single movement, then prove the scale with numbers. Leave alone: falling banknotes, the flame in the logo.
+
+**Grand Theft Auto VI** (second visit day). Seen: cover artwork framed on dark indigo; full-screen city at dusk; scenes fade through the same indigo; pink only on "Buy Now", which stays in the header after the first screen. The first screen stayed empty for several seconds during our visit.
+Principle: one dark tone between scenes makes different pictures feel like one place. Leave alone: pink and violet dusk, comic-panel cover.
+
+**Igloo** (the company, second visit day). Seen: a white line drawing of an igloo gains stone, then ground, then mountains; further scrolling passes objects in ice and a figure made of particles, and the igloo breaks into blocks; one cold grey throughout. We found no readable page text, so the content may be closed to screen readers.
+Principle: building the subject in front of the visitor can replace an introduction. Keep real text beside it. Leave alone: the igloo, grey fog with white outlines.
+
 ## Health and learning
 
 **Headspace.** Seen: yellow `#ffce00`, blue `#0061ef`, pink and orange blocks; simple round characters; "What kind of headspace are you looking for?" answered by six plain choices.
@@ -164,6 +181,7 @@ Follow or break these on purpose.
 - Accent colour is scarce and usually marks an action.
 - Software and finance repeat one order: claim, product image, customer logos, feature grid, quotes.
 - Consumer brands repeat another: full-screen photograph, two small buttons, product row, paired stories.
+- Motion-led sites share a loader, a full-screen opening and one object that changes with scrolling. The loader is the part to drop.
 - Wordmarks blown up to full width (Acne Studios, Glossier, Rijksmuseum, Graza) are now a habit too.
 
 ## Gaps
@@ -177,4 +195,4 @@ Things none of these front pages did, so there is room.
 
 ## Not observed
 
-These were attempted and gave nothing usable, so no claims are made about them: Aesop, Vitra, Blue Bottle Coffee, Ace Hotel and MoMA (refused the visit); Awwwards (server error); Patagonia (maintenance page); Herman Miller and Mavi (redirected to an unreachable site); Sony, Dyson, Tesla, LEGO and Espressolab (refused the visit); Mikel (server error); Gloria Jean's Türkiye (styles did not load); Kronotrop (redirected to an unreachable site); Nike (error dialog); Caffè Nero (international site only, covered by a cookie dialog); Le Labo (region gate); Vakko and Are na (empty or error page).
+These were attempted and gave nothing usable, so no claims are made about them: Aesop, Vitra, Blue Bottle Coffee, Ace Hotel and MoMA (refused the visit); Awwwards (server error); Patagonia (maintenance page); Herman Miller and Mavi (redirected to an unreachable site); Sony, Dyson, Tesla, LEGO and Espressolab (refused the visit); Mikel (server error); Gloria Jean's Türkiye (styles did not load); Kronotrop (redirected to an unreachable site); Nike (error dialog); Caffè Nero (international site only, covered by a cookie dialog); Le Labo (region gate); Lusion (3D scene did not render); Delassus (redirected to an unreachable site); Vakko and Are na (empty or error page).
