@@ -23,8 +23,6 @@ Follow the user's stated constraints over anything here, including when they ask
 
 Start with [references/field-notes.md](references/field-notes.md): dated observations of 40 brand sites in 15 fields. Read the entries that matter, plus the closing sections on shared habits and gaps. If notes are enough for the request, or there is no network, say so and move on.
 
-A second visit day added four motion-led sites and an Entertainment field, so the notes now hold 44 sites in 16 fields.
-
 For fresh research, choose 5 to 8 sites: at most three from the client's own field and the rest from distant ones, because a design informed only by its own category converges on that category's average. Sites the user names come first; [references/candidates.md](references/candidates.md) lists others.
 
 Open each site in a browser and record it as [references/measuring.md](references/measuring.md) describes. It also explains when a page loaded too badly to trust. **Look at the screenshots.** Measurements cannot see composition.
@@ -66,7 +64,7 @@ Save the result as `brand/direction.md`.
 1. **Write the real copy first.** Never invent prices, awards, customers, quotes or statistics. Use visible placeholders such as `[price]` and list them for the user at the end.
 2. **Give every section a visitor question to answer.** Cut sections that answer none.
 3. **Set tokens** for colour, type and spacing as CSS variables. In an existing project, use its framework and components.
-4. **Build the signature before anything else.** If it does not work, return to the direction; decoration will not rescue it. Keep everything around it quiet. If it moves, or the user asks for animation, read the Motion section of the measuring guide first.
+4. **Build the signature before anything else.** If it does not work, return to the direction; decoration will not rescue it. Keep everything around it quiet.
 5. **Recompose for small screens.** The signature should have its own mobile form, not a shrunken one.
 
 Without photography, use typography, drawing from the subject, or an obvious placeholder. Never take logos, images, copy or code from the reference sites.
